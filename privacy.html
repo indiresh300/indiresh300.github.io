@@ -16,7 +16,7 @@
 <ul>
 <li>uploads the channel's own videos as private, sets their title, description and tags, schedules them public after the owner's approval, and deletes the owner's own private drafts on request;</li>
 <li>reads the channel's own video and channel statistics (views, likes, comments, subscribers) and YouTube Analytics reports for the channel's own videos;</li>
-<li>searches public YouTube results (with an API key, no sign-in) to see which history subjects people are watching.</li>
+<li>reads public YouTube search results and the public most-popular chart (with an API key, no sign-in), in YouTube's own order, to see which history subjects people are watching.</li>
 </ul>
 
 <h2>What it stores, where, and for how long</h2>
@@ -24,7 +24,7 @@
 <ul>
 <li><strong>Sign-in token:</strong> kept until access is revoked (see below).</li>
 <li><strong>The channel's own statistics and Analytics reports:</strong> refreshed regularly and deleted within 30 days.</li>
-<li><strong>Public YouTube search results</strong> (video titles, channel details, counts): deleted within 30 days. They are used only to choose a subject; no scores or rankings are computed from them.</li>
+<li><strong>Public YouTube search and chart results</strong> (video titles, channel details, counts as returned): deleted within 30 days. They are used only to choose a subject; no scores or rankings are computed from them.</li>
 <li>Records of the owner's own uploaded videos (video ID, title, schedule) are kept for the owner's records.</li>
 </ul>
 
